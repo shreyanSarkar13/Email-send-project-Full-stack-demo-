@@ -27,9 +27,7 @@ const submitContact = async (req, res) => {
         await sendContactEmail(name.trim(), email.trim(), message.trim());
         return res.status(200).json({
             status: true,
-            message: "Email Sent successfully",
-            name: name,
-            email: email
+            message: "Email Sent successfully"
         });
     }
     catch(error){

@@ -11,17 +11,7 @@ const authRoutes = require("./routes/authRoutes");
 //----------CONTACT ROUTES---------------//
 const contactRoutes = require("./routes/contactRoutes");
 
-const rateLimit = require("express-rate-limit");
-const limiter = rateLimit({
-    windowMs: 30*60*1000,
-    limit: 100,
-    message:{
-        success: false,
-        message: "Too many requests. Try again after sometime"
-    }
-});
 
-app.use(limiter);
 
 const port = 6980;
 
@@ -96,8 +86,6 @@ app.use("/api/auth", authRoutes);
 //-----------------------------CONTACT API------------------
 
 app.use("/api/contact",contactRoutes);
-
-
 
 app.listen(port ,() =>{
     console.log(`Serving Running at port ${port}`);

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import ShowModal from "./showModal";
+import ShowModal from "./ShowModal";
 
 export default function ContactForm() {
     const [name, setName] = useState("");
